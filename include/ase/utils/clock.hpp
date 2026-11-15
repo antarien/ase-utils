@@ -18,7 +18,11 @@
  * @usecase     usecase:100432 - read wall clock time
  * @created     2026-06-10
  * @modified    2026-10-13
- * @version     1.1.0
+ * @version     00.00.26.00026 [init]
+ *
+ * Copyright (c) Jan Ohlmann. All rights reserved.
+ * Licensed to ANTARES SIMULACAO LTDA. Use is governed by LICENSE.md and PJV.md in this repository.
+ * SPDX-License-Identifier: LicenseRef-ASE-LIC
  */
 
 #include <ctime>
