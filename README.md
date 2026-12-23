@@ -87,6 +87,9 @@ gelöscht (2026-08-20) — sie hatte baumweit null Rufer. Es bleibt `get(key, de
 
 ### .env File Format
 
+Case: usecase:101355 - read the engine configuration (actor Engine Configuration Framework). The example holds no
+secret and no key: real values stand only in the gitignored `.env`.
+
 ```bash
 # Comments start with #
 MONGODB_URI=mongodb+srv://user:pass@cluster.mongodb.net
@@ -102,9 +105,8 @@ HTTP_PORT=8090 # Default HTTP port
 # Empty lines are ignored
 
 # Multiline values (must be quoted)
-PRIVATE_KEY="-----BEGIN PRIVATE KEY-----
-MIIEvQIBADANBgkqhkiG9w0BAQEFAASC...
------END PRIVATE KEY-----"
+WELCOME_TEXT="Welcome to the engine.
+This value spans two lines."
 ```
 
 ### Supported .env Features
